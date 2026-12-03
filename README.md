@@ -25,12 +25,3 @@
     </td>
   </tr>
 </table>
-
-<h2>GitHub 活动</h2>
-
-<table>
-  <tr>
-    <td width="50%"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=GaryChangCN&amp;theme=tokyonight" width="100%" alt="GitHub 统计" /></td>
-    <td width="50%"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=GaryChangCN&amp;theme=tokyonight" width="100%" alt="按仓库统计的常用语言" /></td>
-  </tr>
-</table>
