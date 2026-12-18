@@ -3,6 +3,7 @@
   <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&amp;size=19&amp;duration=2500&amp;pause=1600&amp;color=0078D4&amp;center=true&amp;width=500&amp;lines=Web+Frontend;Android+%2F+iOS+%2F+HarmonyOS;Developer+Tools+%26+AI+Agents" alt="Web Frontend · Android / iOS / HarmonyOS · Developer Tools &amp; AI Agents" />
 </p>
 <p align="center">我做 Web 前端，也开发 Android、iOS 和 HarmonyOS 应用。平时还写开发工具，折腾 AI Agent。</p>
+<p align="center"><a href="https://garychang.cn/">Gary 的自留地</a></p>
 
 <table>
   <tr>
